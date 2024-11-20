@@ -40,7 +40,7 @@ Instead of a mishmash of update methods, we'll use one consistent pattern.
 
 * Rather than trying to match the GitHub REST API documentation structure, look at the GraphQL structure. 
 * Example: instead of `gitHub.getRepository("hub4j/github-api")` there will be `gitHub.repository().nameWithOwner("hub4j/github-api")`
-* Example: instead of `repository.queryPullRequests().state(GHIssueState.CLOSED).list().toList()` there will be `repository.pullRequests().state(GHIssueState.CLOSED).list().toList()`
+* Example: instead of `repository.queryPullRequests().state(GHIssueState.CLOSED).list().toList()` there will be `repository.pullRequests().state(GHIssueState.CLOSED).toList()`
 
 ## Preview APIs controlled by the `GitHub` instance 
 
